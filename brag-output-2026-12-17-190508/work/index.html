@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:D;src:url(fonts/InterDisplay-Bold.otf);font-weight:700}
+@font-face{font-family:T;src:url(fonts/Inter-Medium.otf);font-weight:500}
+@font-face{font-family:T;src:url(fonts/Inter-SemiBold.otf);font-weight:600}
+:root{--bg:#0E1015;--acc:#FF5B2E}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);color:#fff}
+#bg{position:absolute;inset:0;background:var(--bg)}
+#world{position:absolute;inset:0}
+.layer{position:absolute;inset:0;display:none}
+.card{position:absolute;overflow:hidden;border-radius:16px;background:#fff;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.card img{width:100%;height:100%;object-fit:cover;display:block}
+.full{left:0;top:560px;width:1080px;height:720px;border-radius:0}
+.cap{position:absolute;left:80px;width:920px;font:700 118px/.92 D;letter-spacing:-0.04em;text-transform:uppercase;transform-origin:left center}
+.mid{position:absolute;left:80px;width:920px;font:700 120px/.9 D;letter-spacing:-0.045em;text-transform:uppercase;transform-origin:left center}
+.big{font:700 520px/.8 D;letter-spacing:-0.07em}
+.small{font:600 40px/1.25 T;letter-spacing:-0.01em;text-transform:none}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+#rule{position:absolute;left:80px;width:860px;top:1476px;height:2px;background:#272A33}
+#foot{position:absolute;left:80px;width:860px;top:1496px;font:500 21px T;color:#6C717C}
+</style></head>
+<body>
+<div id="bg"></div>
+<div id="world">
+  <!-- image layers -->
+  <div class="layer" id="L_brain"><div class="card full"><img src="assets/kims_brain.jpg"></div></div>
+  <div class="layer" id="L_pom"><div class="card full"><img src="assets/kims_pom.jpg"></div></div>
+  <div class="layer" id="L_kidney"><div class="card full"><img src="assets/kims_kidney.jpg"></div></div>
+  <div class="layer" id="L_heart"><div class="card full"><img src="assets/kims_heart.jpg"></div></div>
+  <div class="layer" id="L_grid4">
+    <div class="card g" style="left:0;top:560px;width:530px;height:354px;border-radius:0"><img src="assets/kims_brain.jpg"></div>
+    <div class="card g" style="left:550px;top:560px;width:530px;height:354px;border-radius:0"><img src="assets/kims_pom.jpg"></div>
+    <div class="card g" style="left:0;top:934px;width:530px;height:354px;border-radius:0"><img src="assets/kims_kidney.jpg"></div>
+    <div class="card g" style="left:550px;top:934px;width:530px;height:354px;border-radius:0"><img src="assets/kims_heart.jpg"></div>
+  </div>
+  <div class="layer" id="L_logo"><div class="card full"><img src="assets/care_logo.jpg" style="object-fit:contain;padding:60px 120px;background:#fff"></div></div>
+  <div class="layer" id="L_bldg"><div class="card full"><img src="assets/care_bldg.jpg"></div></div>
+  <div class="layer" id="L_bill"><div class="card full"><img src="assets/kims_bill.jpg"></div></div>
+  <div class="layer" id="L_helmet"><div class="card full"><img src="assets/helmet.jpg"></div></div>
+  <div class="layer" id="L_bulb"><div class="card full"><img src="assets/bulb.jpg" style="object-position:30% center"></div></div>
+  <div class="layer" id="L_vase"><div class="card full"><img src="assets/vase.jpg" style="object-position:40% center"></div></div>
+  <div class="layer" id="L_collage">
+    <div class="card c" style="left:60px;top:840px;width:560px;height:322px"><img src="assets/helmet.jpg"></div>
+    <div class="card c" style="left:540px;top:1010px;width:400px;height:303px"><img src="assets/bulb.jpg"></div>
+    <div class="card c" style="left:120px;top:1170px;width:340px;height:268px"><img src="assets/vase.jpg"></div>
+  </div>
+  <div class="layer" id="L_tmb"><div class="card full"><img src="assets/tmb.jpg" style="object-position:left center"></div></div>
+  <div class="layer" id="L_dante"><div class="card full"><img src="assets/dante.jpg"></div></div>
+  <div class="layer" id="L_gw"><div class="card full"><img src="assets/greenwin.jpg" style="object-position:center 30%"></div></div>
+  <div class="layer" id="L_lift"><div class="card full"><img src="assets/lift2.jpg" style="object-position:center 45%"></div></div>
+  <div class="layer" id="L_apollo"><div class="card full"><img src="assets/apollo100.jpg"></div></div>
+  <div class="layer" id="L_bear"><div class="card full"><img src="assets/bear_desk.jpg" style="object-position:center 35%"></div></div>
+  <div class="layer" id="L_grid6">
+    <div class="card s" style="left:0;top:560px;width:353px;height:353px;border-radius:0"><img src="assets/tmb.jpg" style="object-position:left center"></div>
+    <div class="card s" style="left:363px;top:560px;width:354px;height:353px;border-radius:0"><img src="assets/dante.jpg"></div>
+    <div class="card s" style="left:727px;top:560px;width:353px;height:353px;border-radius:0"><img src="assets/greenwin.jpg" style="object-position:center 30%"></div>
+    <div class="card s" style="left:0;top:923px;width:353px;height:353px;border-radius:0"><img src="assets/lift2.jpg"></div>
+    <div class="card s" style="left:363px;top:923px;width:354px;height:353px;border-radius:0"><img src="assets/apollo100.jpg"></div>
+    <div class="card s" style="left:727px;top:923px;width:353px;height:353px;border-radius:0"><img src="assets/bear_desk.jpg" style="object-position:center 35%"></div>
+  </div>
+  <div class="layer" id="L_strip">
+    <div class="card st" style="left:80px;top:1150px;width:273px;height:290px"><img src="assets/kims_brain.jpg" style="object-position:20% center"></div>
+    <div class="card st" style="left:373px;top:1150px;width:274px;height:290px"><img src="assets/care_logo_or.jpg" style="object-fit:contain;background:#F69220;padding:0 10px"></div>
+    <div class="card st" style="left:667px;top:1150px;width:273px;height:290px"><img src="assets/apollo100.jpg" style="object-position:40% center"></div>
+  </div>
+
+  <!-- text layers -->
+  <div class="layer" id="T_one"><div class="cap" style="top:300px">One<br>object.</div></div>
+  <div class="layer" id="T_every"><div class="cap" style="top:300px">Every<br>speciality.</div></div>
+  <div class="layer" id="T_11"><div class="mid" style="top:400px"><div class="big" style="color:var(--acc)">11</div><div style="margin-top:60px">Healthcare<br>brands.</div></div></div>
+  <div class="layer" id="T_38"><div class="mid" style="top:400px;color:var(--bg)"><div class="big">38</div><div style="margin-top:60px">Projects.</div></div></div>
+  <div class="layer" id="T_logo"><div class="cap" style="top:409px">Logo.</div></div>
+  <div class="layer" id="T_sign"><div class="cap" style="top:409px">Signage.</div></div>
+  <div class="layer" id="T_hoard"><div class="cap" style="top:300px">30 ft<br><span style="color:var(--acc)">hoarding.</span></div></div>
+  <div class="layer" id="T_trauma"><div class="cap" style="top:300px">Trauma<br>care.</div></div>
+  <div class="layer" id="T_zero"><div class="cap" style="top:300px;font-size:128px">Zero injuries<br><span style="color:var(--acc)">shown.</span></div></div>
+  <div class="layer" id="T_banks"><div class="cap" style="top:409px">Banks.</div></div>
+  <div class="layer" id="T_perf"><div class="cap" style="top:409px">Perfume.</div></div>
+  <div class="layer" id="T_ev"><div class="cap" style="top:409px">EVs.</div></div>
+  <div class="layer" id="T_ins"><div class="cap" style="top:409px">Insurance.</div></div>
+  <div class="layer" id="T_onc"><div class="cap" style="top:409px">Oncology.</div></div>
+  <div class="layer" id="T_masc"><div class="cap" style="top:409px">Mascots.</div></div>
+  <div class="layer" id="T_10"><div class="cap" style="top:409px"><span style="color:var(--acc)">10</span> brands.</div></div>
+  <div class="layer" id="T_eng"><div class="mid" style="top:780px;font-size:200px">English.</div></div>
+  <div class="layer" id="T_tam"><div class="mid" style="top:780px;font-size:200px;color:var(--bg)">Tamil.</div></div>
+  <div class="layer" id="T_draft"><div class="mid" style="top:520px;font-size:220px;line-height:.86">From<br>draft<br><span style="color:var(--acc)">one.</span></div><div class="cap small" style="top:1150px;color:#A9AEB8;font-size:44px">Local language by default.</div></div>
+  <div class="layer" id="T_launch"><div class="mid" style="top:600px;font-size:128px">Launching a<br><span style="color:var(--acc)">speciality?</span></div></div>
+  <div class="layer" id="T_talk"><div class="mid" style="top:380px;font-size:230px;line-height:.86;color:var(--acc)">Let’s<br>talk.</div><div class="cap small" style="top:830px;color:#fff;font-size:44px">Brand &amp; Communication Design<br><span style="color:#A9AEB8">Portfolio 2026</span></div></div>
+</div>
+<div id="flash"></div>
+<div id="rule"></div>
+<div id="foot">All work shown is from my personal portfolio. It was not produced by or for OneFrame.</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3);
+const back=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const B=0.4;
+// [layer, start, end, kind]  kind: z = image punch-in, s = text slam, g = grid pops, n = number slam
+const TL=[
+ ['L_brain',0,.4,'z'],['L_pom',.4,.8,'z'],['L_kidney',.8,1.2,'z'],['L_heart',1.2,1.6,'z'],
+ ['T_one',0,1.6,'s'],
+ ['L_grid4',1.6,3.2,'g'],['T_every',1.6,3.2,'s'],
+ ['T_11',3.2,4.4,'n'],['T_38',4.4,5.6,'n'],
+ ['L_logo',5.6,6.4,'z'],['T_logo',5.6,6.4,'s'],['L_bldg',6.4,7.2,'z'],['T_sign',6.4,7.2,'s'],['L_bill',7.2,8.4,'z'],['T_hoard',7.2,8.4,'s'],
+ ['L_helmet',8.4,8.8,'z'],['L_bulb',8.8,9.2,'z'],['L_vase',9.2,9.6,'z'],['T_trauma',8.4,9.6,'s'],
+ ['L_collage',9.6,11.2,'g'],['T_zero',9.6,11.2,'s'],
+ ['L_tmb',11.2,11.6,'z'],['T_banks',11.2,11.6,'s'],['L_dante',11.6,12.0,'z'],['T_perf',11.6,12.0,'s'],
+ ['L_gw',12.0,12.4,'z'],['T_ev',12.0,12.4,'s'],['L_lift',12.4,12.8,'z'],['T_ins',12.4,12.8,'s'],
+ ['L_apollo',12.8,13.2,'z'],['T_onc',12.8,13.2,'s'],['L_bear',13.2,13.6,'z'],['T_masc',13.2,13.6,'s'],
+ ['L_grid6',13.6,14.4,'g'],['T_10',13.6,14.4,'s'],
+ ['T_eng',14.4,14.8,'s'],['T_tam',14.8,15.2,'s'],['T_draft',15.2,17.2,'s'],
+ ['T_launch',17.2,18.4,'s'],['T_talk',18.4,20.01,'s'],['L_strip',18.8,20.01,'g'],
+];
+// background colour per span
+const BG=[[3.2,4.4,'#0E1015'],[4.4,5.6,'#FF5B2E'],[14.8,15.2,'#FF5B2E']];
+const FLASH=[0,1.6,3.2,5.6,8.4,11.2,14.4,17.2,18.4];
+const SHAKE=[3.2,4.4,15.2,18.4];
+window.render=function(t){
+  let bg='#0E1015'; for(const [a,b,c] of BG) if(t>=a&&t<b) bg=c; $('bg').style.background=bg;
+  // footer colour flips on orange
+  $('foot').style.color=bg=='#FF5B2E'?'#5A2414':'#6C717C'; $('rule').style.background=bg=='#FF5B2E'?'#E04A20':'#272A33';
+  for(const el of document.querySelectorAll('.layer')) el.style.display='none';
+  for(const [id,a,b,k] of TL){
+    if(t<a||t>=b) continue; const el=$(id); el.style.display='block'; const lt=t-a;
+    if(k=='z'){ const c=el.querySelector('.card'); const z=1.10-0.10*eo(cl(lt/(b-a)));
+      c.style.transform=`scale(${z.toFixed(4)})`; }
+    if(k=='s'||k=='n'){ for(const c of el.children){ const s=1+(k=='n'?.35:.18)*(1-eo(cl(lt/.13)));
+      c.style.transform=`scale(${s.toFixed(4)})`; } }
+    if(k=='g'){ el.querySelectorAll('.card').forEach((c,i)=>{ const st=i*.067; const x=back(cl((lt-st)/.2));
+      c.style.opacity=lt>=st?1:0; c.style.transform=`scale(${(.7+.3*x).toFixed(4)})`; }); }
+  }
+  // shake
+  let sx=0,sy=0; for(const s of SHAKE){ const d=t-s; if(d>=0&&d<.2){ const a=(1-d/.2)*14; sx+=a*Math.sin(d*170); sy+=a*Math.cos(d*130);} }
+  $('world').style.transform=`translate(${sx.toFixed(1)}px,${sy.toFixed(1)}px)`;
+  // flash: 3 frames, max .45 opacity
+  let f=0; for(const s of FLASH){ const d=t-s; if(d>=0&&d<.1) f=Math.max(f,.45*(1-d/.1)); }
+  $('flash').style.opacity=f.toFixed(3);
+};
+window.render(0);
+</script>
+</body></html>
