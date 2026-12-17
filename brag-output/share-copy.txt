@@ -1,0 +1,1 @@
+My first AI shot burned 1,000 credits to show me the chai pour stops at 3.2 seconds. The cause was one contradiction in the prompt. So I built a Creative Director skill for Claude: it checks the price before every Magnific or Higgsfield generation, locks the look in 100-credit stills, and fixes failed clips in text instead of re-rolling them.

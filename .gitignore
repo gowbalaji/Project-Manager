@@ -1,0 +1,7 @@
+# /brag intermediates (re-creatable with render.js / music.py)
+brag-output*/work/frames/
+brag-output*/work/stills/
+brag-output*/work/pages/
+brag-output*/work/hi/
+brag-output*/work/*.png
+brag-output*/work/*.wav

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:D;src:url(fonts/InterDisplay-Bold.otf);font-weight:700}
+@font-face{font-family:D;src:url(fonts/InterDisplay-SemiBold.otf);font-weight:600}
+@font-face{font-family:T;src:url(fonts/Inter-Medium.otf);font-weight:500}
+@font-face{font-family:T;src:url(fonts/Inter-SemiBold.otf);font-weight:600}
+:root{--bg:#0E1015;--fg:#FFFFFF;--mut:#A9AEB8;--acc:#FF5B2E;--line:#272A33}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);color:var(--fg);font-family:T,sans-serif}
+.stage{position:absolute;inset:0;background:radial-gradient(ellipse at 30% 30%,#161922 0%,var(--bg) 65%)}
+.scene{position:absolute;inset:0;display:none}
+.a{position:absolute;left:80px;width:860px}
+.kick{font:600 28px T;letter-spacing:.16em;color:var(--acc);text-transform:uppercase}
+.h{font:700 92px/1.02 D;letter-spacing:-0.035em}
+.sub{font:500 42px/1.3 T;color:var(--mut);letter-spacing:-0.01em}
+.card{position:absolute;overflow:hidden;border-radius:18px;background:#fff;box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.card img{width:100%;height:100%;object-fit:cover;display:block}
+.chip{position:absolute;font:600 30px T;padding:12px 24px;border-radius:40px;background:var(--acc);color:#fff;letter-spacing:-0.01em}
+.lbl{position:absolute;left:14px;bottom:14px;font:600 22px T;padding:8px 16px;border-radius:30px;background:rgba(14,16,21,.82);color:#fff}
+.stat .n{font:700 128px/1 D;letter-spacing:-0.05em}
+.stat .l{font:500 28px/1.25 T;color:var(--mut);margin-top:12px}
+#foot{position:absolute;left:80px;width:860px;top:1496px;font:500 21px T;color:#6C717C}
+#rule{position:absolute;left:80px;width:860px;top:1476px;height:2px;background:var(--line)}
+</style></head>
+<body><div class="stage">
+
+<!-- 1 hook -->
+<div class="scene" id="s1">
+  <div class="a kick" id="s1k" style="top:300px">KIMS Health · Speciality campaign</div>
+  <div class="a h" id="s1h" style="top:352px">One object for<br>every speciality.</div>
+  <div class="card" id="s1c" style="left:80px;top:640px;width:860px;height:574px"><img class="k" src="assets/kims_brain.jpg" style="position:absolute;inset:0"><img class="k" src="assets/kims_pom.jpg" style="position:absolute;inset:0"><img class="k" src="assets/kims_kidney.jpg" style="position:absolute;inset:0"><img class="k" src="assets/kims_heart.jpg" style="position:absolute;inset:0"></div>
+  <div class="card g" style="left:80px;top:640px;width:420px;height:280px"><img src="assets/kims_brain.jpg"></div>
+  <div class="card g" style="left:520px;top:640px;width:420px;height:280px"><img src="assets/kims_pom.jpg"></div>
+  <div class="card g" style="left:80px;top:940px;width:420px;height:280px"><img src="assets/kims_kidney.jpg"></div>
+  <div class="card g" style="left:520px;top:940px;width:420px;height:280px"><img src="assets/kims_heart.jpg"></div>
+</div>
+
+<!-- 2 reveal -->
+<div class="scene" id="s2">
+  <div class="a kick" id="s2k" style="top:330px">Portfolio 2026</div>
+  <div class="a" id="s2t" style="top:384px;font:700 124px/0.98 D;letter-spacing:-0.045em">Brand &amp;<br>Communication<br>Design</div>
+  <div class="a sub" id="s2s" style="top:800px">Hospital and healthcare marketing first.</div>
+  <div class="a" style="top:1000px;display:flex;gap:30px">
+    <div class="stat" id="st0" style="flex:1"><div class="n" style="color:var(--acc)">0</div><div class="l">hospital &amp;<br>healthcare brands</div></div>
+    <div class="stat" id="st1" style="flex:1"><div class="n">0</div><div class="l">healthcare<br>projects</div></div>
+    <div class="stat" id="st2" style="flex:1"><div class="n">0</div><div class="l">projects<br>in total</div></div>
+  </div>
+</div>
+
+<!-- 3 one system -->
+<div class="scene" id="s3">
+  <div class="a kick" id="s3k" style="top:300px">One system everywhere</div>
+  <div class="a h" id="s3h" style="top:352px;font-size:84px">From the first logo<br>to the 30 ft hoarding.</div>
+  <div class="card" id="s3c" style="left:80px;top:620px;width:860px;height:540px">
+    <img id="s3a" src="assets/care_logo.jpg" style="position:absolute;inset:0;object-fit:contain;background:#fff;padding:40px">
+    <img id="s3b" src="assets/care_bldg.jpg" style="position:absolute;inset:0">
+    <img id="s3d" src="assets/kims_bill.jpg" style="position:absolute;inset:0">
+  </div>
+  <div class="chip" id="s3chip" style="left:80px;top:1196px">01 · Logo</div>
+</div>
+
+<!-- 4 idea -->
+<div class="scene" id="s4">
+  <div class="a kick" id="s4k" style="top:300px">Soundarapandian · Trauma care</div>
+  <div class="a h" id="s4h" style="top:352px;font-size:84px">Trauma care, told<br>without a single injury.</div>
+  <div class="card" id="c4a" style="left:80px;top:610px;width:600px;height:345px"><img src="assets/helmet.jpg"></div>
+  <div class="card" id="c4b" style="left:520px;top:860px;width:420px;height:318px"><img src="assets/bulb.jpg"></div>
+  <div class="card" id="c4c" style="left:80px;top:1060px;width:400px;height:316px"><img src="assets/vase.jpg"></div>
+</div>
+
+<!-- 5 range -->
+<div class="scene" id="s5">
+  <div class="a kick" id="s5k" style="top:300px">14 projects · 10 brands</div>
+  <div class="a h" id="s5h" style="top:352px">Brands across<br>industries.</div>
+  <div class="card t" style="left:80px;top:600px;width:420px;height:280px"><img src="assets/apollo100.jpg"><div class="lbl">Apollo Proton</div></div>
+  <div class="card t" style="left:520px;top:600px;width:420px;height:280px"><img src="assets/dante.jpg"><div class="lbl">Dante Parfums</div></div>
+  <div class="card t" style="left:80px;top:900px;width:420px;height:280px"><img src="assets/tmb.jpg" style="object-position:left center"><div class="lbl">Tamilnad Mercantile Bank</div></div>
+  <div class="card t" style="left:520px;top:900px;width:420px;height:280px"><img src="assets/greenwin.jpg" style="object-position:center 35%"><div class="lbl">GreenWin EV</div></div>
+  <div class="card t" style="left:80px;top:1200px;width:420px;height:250px"><img src="assets/lift2.jpg" style="object-position:center 45%"><div class="lbl">Star Health FitFest</div></div>
+  <div class="card t" style="left:520px;top:1200px;width:420px;height:250px"><img src="assets/bear_desk.jpg" style="object-position:center 30%"><div class="lbl">CARE AKPS · Dr.Care</div></div>
+</div>
+
+<!-- 6 outro -->
+<div class="scene" id="s6">
+  <div class="a kick" id="s6k" style="top:330px">Let’s work together</div>
+  <div class="a h" id="s6h" style="top:382px;font-size:72px">Launching a speciality,<br>or opening a new centre?</div>
+  <div class="a" id="s6t" style="top:640px;font:700 120px/0.98 D;letter-spacing:-0.045em;color:var(--acc)">I’d be glad<br>to help.</div>
+  <div class="a sub" id="s6s" style="top:930px;color:#fff;font-size:44px">Brand &amp; Communication Design<br><span style="color:var(--mut)">Portfolio 2026</span></div>
+</div>
+
+<div id="s6strip" style="position:absolute;left:80px;top:1130px;width:860px;height:290px;display:none">
+  <div class="card s6" style="left:0;top:0;width:273px;height:290px"><img src="assets/kims_brain.jpg" style="object-position:20% center"></div>
+  <div class="card s6" style="left:293px;top:0;width:274px;height:290px"><img src="assets/care_logo_or.jpg" style="object-fit:contain;background:#F69220;padding:0 10px"></div>
+  <div class="card s6" style="left:587px;top:0;width:273px;height:290px"><img src="assets/apollo100.jpg" style="object-position:40% center"></div>
+</div>
+<div id="rule"></div>
+<div id="foot">All work shown is from my personal portfolio. It was not produced by or for OneFrame.</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3);
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const back=x=>{const c=1.5;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function show(el,t,a,out,dy=36,dur=.3,od=.2){
+  const i=eo(p(t,a,a+dur)),o=eo(p(t,out-od,out));
+  el.style.opacity=(i*(1-o)).toFixed(3);
+  el.style.transform=`translateY(${((1-i)*dy-o*24).toFixed(1)}px)`;
+}
+function pop(el,t,a,out,dur=.3,od=.2){
+  const i=back(p(t,a,a+dur)),o=eo(p(t,out-od,out));
+  el.style.opacity=(cl(p(t,a,a+.08))*(1-o)).toFixed(3);
+  el.style.transform=`scale(${(.82+.18*i).toFixed(4)}) translateY(${(-o*24).toFixed(1)}px)`;
+}
+const S=[['s1',0,3],['s2',3,6.5],['s3',6.5,10.5],['s4',10.5,14],['s5',14,17],['s6',17,20.01]];
+const kims=['kims_brain','kims_pom','kims_kidney','kims_heart'];
+window.render=function(t){
+  for(const [id,a,b] of S) $(id).style.display=(t>=a&&t<b)?'block':'none';
+  // footer: always present, subtle
+  $('foot').style.opacity=$('rule').style.opacity=eo(p(t,0,.3)).toFixed(3);
+  if(t<3){
+    show($('s1k'),t,0,3,20,.2); show($('s1h'),t,0.02,3,30,.25);
+    const c=$('s1c'), k=Math.min(3,Math.floor(t/0.5));
+    document.querySelectorAll('#s1c .k').forEach((im,i)=>im.style.display=i==k?'block':'none');
+    const local=t-k*0.5, punch=1+0.035*(1-eo(cl(local/.25)));
+    c.style.display=t<2?'block':'none';
+    c.style.opacity=cl(t/.12).toFixed(3); c.style.transform=`scale(${punch.toFixed(4)})`;
+    document.querySelectorAll('#s1 .g').forEach((g,i)=>{ if(t<2){g.style.opacity=0;return;} pop(g,t,2+i*.125,3,.28); });
+  }
+  if(t>=3&&t<6.5){
+    show($('s2k'),t,3.02,6.5,20,.2);
+    const ti=back(p(t,3.05,3.4)), o=eo(p(t,6.3,6.5));
+    $('s2t').style.opacity=(cl(p(t,3.05,3.15))*(1-o)).toFixed(3);
+    $('s2t').style.transform=`translateY(${((1-ti)*60-o*24).toFixed(1)}px)`;
+    show($('s2s'),t,3.4,6.5);
+    const N=[11,24,38];
+    for(let i=0;i<3;i++){ const el=$('st'+i); show(el,t,3.75+i*.125,6.5,30,.3);
+      el.querySelector('.n').textContent=Math.round(N[i]*eo(p(t,3.75+i*.125,4.6+i*.125))); }
+  }
+  if(t>=6.5&&t<10.5){
+    show($('s3k'),t,6.52,10.5,20,.2); show($('s3h'),t,6.55,10.5,30,.28);
+    show($('s3c'),t,6.9,10.5,50,.35);
+    // wipes: building at 8.0, hoarding at 9.0 (clip-path reveal left->right)
+    const w1=eio(p(t,8.0,8.3)), w2=eio(p(t,9.0,9.3));
+    $('s3b').style.clipPath=`inset(0 ${(100-w1*100).toFixed(2)}% 0 0)`;
+    $('s3d').style.clipPath=`inset(0 ${(100-w2*100).toFixed(2)}% 0 0)`;
+    const step=t<8?0:t<9?1:2;
+    const chips=['01 · CARE AKPS logo','02 · Hospital signage','03 · KIMS 30 × 20 ft hoarding'];
+    const ch=$('s3chip'); ch.textContent=chips[step];
+    const ct=[6.9,8.0,9.0][step]; pop(ch,t,ct+.05,10.5,.25);
+  }
+  if(t>=10.5&&t<14){
+    show($('s4k'),t,10.52,14,20,.2); show($('s4h'),t,10.55,14,30,.28);
+    pop($('c4a'),t,11.0,14); pop($('c4b'),t,11.5,14); pop($('c4c'),t,12.0,14);
+    $('c4a').style.transform+=' rotate(-1.2deg)'; $('c4b').style.transform+=' rotate(1.5deg)'; $('c4c').style.transform+=' rotate(-0.8deg)';
+  }
+  if(t>=14&&t<17){
+    show($('s5k'),t,14.02,17,20,.2); show($('s5h'),t,14.05,17,30,.28);
+    document.querySelectorAll('#s5 .t').forEach((g,i)=>pop(g,t,14.5+i*.25,17,.28));
+  }
+  if(t>=17){
+    show($('s6k'),t,17.02,99,20,.2); show($('s6h'),t,17.05,99,30,.3);
+    const ti=back(p(t,17.5,17.85));
+    $('s6t').style.opacity=cl(p(t,17.5,17.6)).toFixed(3);
+    $('s6t').style.transform=`translateY(${((1-ti)*50).toFixed(1)}px)`;
+    show($('s6s'),t,18.0,99,24,.3);
+    $('s6strip').style.display='block';
+    document.querySelectorAll('.s6').forEach((g,i)=>pop(g,t,18.5+i*.125,99,.3));
+  } else { $('s6strip').style.display='none';
+  }
+};
+window.render(0);
+</script>
+</body></html>
